@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "airswim",
+  "version": "${version}",
+  "name": "Air Swim",
+  "description": "Allows swimming animation on land",
+  "authors": [
+    "Your Name"
+  ],
+  "contact": {
+    "homepage": "https://nuoyuya.top",
+    "sources": "https://github.com/yourname/airswim"
+  },
+  "license": "All Rights Reserved",
+  "icon": "assets/airswim/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "mc.nuoyuya.top.airswim.Airswim"
+    ],
+    "client": [
+      "mc.nuoyuya.top.airswim.client.AirswimClient"
+    ]
+  },
+  "mixins": [
+    "airswim.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
